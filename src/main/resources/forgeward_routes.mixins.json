@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.forgeward.routes.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ClientLevelMixin", "ConnectionMixin", "HorseSteerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
